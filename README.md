@@ -1,4 +1,4 @@
-# Machine Learning Weekly Practice
+# Machine Learning Weekly 
 
 โปรเจกต์รวมงานปฏิบัติการประจำสัปดาห์ในรายวิชา Machine Learning โดยใช้โปรแกรม Anaconda เป็นสภาพแวดล้อมหลักในการศึกษาและทดลอง
 

@@ -30,11 +30,23 @@
 ### 2. สร้างและตั้งค่า Environment
 
 ```bash
-conda create --name Nindam python=3.11
-conda activate Nindam
+conda create --name Projectname python=3.11
+conda activate Projectname
+```
+### ติดตั้ง tensorflow
+```bash
 pip install tensorflow
+```
+### ติดตั้ง jupyter
+```bash
 conda install jupyter
+```
+### ติดตั้ง numpy
+```bash
 pip install numpy pandas matplotlib scikit-learn
+```
+### ติดตั้ง opencv
+```bash
 pip install opencv-python
 ```
 
